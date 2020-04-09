@@ -1,0 +1,1 @@
+`Timestamp currentUtcTimestamp = Timestamp.valueOf(ZonedDateTime.now(ZoneOffset.UTC).toLocalDateTime());`
